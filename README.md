@@ -4,10 +4,11 @@ Laboratorio educativo de vulnerabilidades en APIs REST con modelo de tres estado
 
 ## Arranque rápido (Docker)
 
-Requisito: [Docker Desktop](https://www.docker.com/products/docker-desktop/) instalado y corriendo.
+Requisito: [Docker Desktop](https://www.docker.com/products/docker-desktop/) instalado y corriendo y Git.
+
 
 ```bash
-git clone xxxxxxxxxxxx
+git clone https://github.com/serggss/progressivevuln-api.git
 cd api-security-lab
 docker compose up --build
 ```
